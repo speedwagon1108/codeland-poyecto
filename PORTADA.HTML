@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeLand</title>
+    <style>
+        /* Reset general */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Fondo y centrado */
+        body {
+            font-family: comic sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #1e1e1e;
+            color: white;
+            overflow: hidden;
+        }
+
+        /* Contenedor general que agrupa imágenes y cuadro */
+        .wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px; /* Espacio entre imágenes y cuadro */
+        }
+
+        /* Cuadro central */
+        .container {
+            text-align: center;
+            padding: 40px 60px;
+            border: 2px solid #fff;
+            border-radius: 10px;
+            background-color: rgba(0, 0, 0, 0.6);
+            width: 400px;  /* ancho fijo */
+            height: 300px; /* alto fijo */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* Título */
+        h1 {
+            font-size: 50px;
+            margin-bottom: 30px;
+        }
+
+        /* Botón */
+        .start-button {
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .start-button:hover {
+            background-color: #45a049;
+        }
+
+        /* Imágenes laterales */
+        .side-image {
+            height: 300px; /* igual al alto del cuadro */
+            width: auto;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body onclick="PlayAudio()">
+  <section> 
+         <audio id="musica1" loop>
+      <source src="audio/menu.mp3" type="audio/mpeg"> </audio>
+  </section>
+<script>
+          function PlayAudio() {
+              document.getElementById("musica1").play();
+          }
+      </script>
+    <div class="wrapper">
+        <!-- Imagen izquierda -->
+        <img src="img/emby grande.png" alt="Imagen izquierda" class="side-image">
+
+        <!-- Cuadro central -->
+        <div class="container">
+            <h1>CODELAND</h1>
+            <a href="index.html">
+                <button class="start-button">Empezar Juego</button>
+            </a>
+        </div>
+
+        <!-- Imagen derecha -->
+        <img src="img/personaje grande.png" alt="Imagen derecha" class="side-image">
+    </div>
+</body>
+</html>
